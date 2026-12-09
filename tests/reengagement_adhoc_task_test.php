@@ -28,11 +28,11 @@ use mod_reengagement\task\reengagement_adhoc_task;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \mod_reengagement\task\reengagement_adhoc_task
  */
-class reengagement_adhoc_task_test extends advanced_testcase {
+final class reengagement_adhoc_task_test extends advanced_testcase {
     /**
      * Tests adhoc task exits gracefully without any customdata.
      */
-    public function test_adhoc_task_no_customdata() {
+    public function test_adhoc_task_no_customdata(): void {
         $task = new reengagement_adhoc_task();
         $task->execute();
     }
@@ -40,7 +40,7 @@ class reengagement_adhoc_task_test extends advanced_testcase {
     /**
      * Tests adhoc task exits gracefully with a missing cmid in customdata.
      */
-    public function test_adhoc_task_missing_cmid_customdata() {
+    public function test_adhoc_task_missing_cmid_customdata(): void {
         // No cmid is customdata, should exit early and not throw exception.
         $task = new reengagement_adhoc_task();
         $task->set_custom_data(['cmid' => null]);
@@ -50,7 +50,7 @@ class reengagement_adhoc_task_test extends advanced_testcase {
     /**
      * Tests adhoc task exits gracefully with an invalid cmid in customdata.
      */
-    public function test_adhoc_task_coursemodule_does_not_exist() {
+    public function test_adhoc_task_coursemodule_does_not_exist(): void {
         // This coursemodule does not exist, it should gracefully exit.
         $task = new reengagement_adhoc_task();
         $task->set_custom_data(['cmid' => 12345]);

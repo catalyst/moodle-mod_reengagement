@@ -23,11 +23,7 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-$string['pluginname'] = 'Reengagement';
-$string['reengagement'] = 'reengagement';
-$string['pluginadministration'] = '';
 $string['modulename'] = 'Reengagement';
-$string['modulenameplural'] = 'Reengagements';
 $string['modulename_help'] = 'The Reengagement activity provides a way for you to send timely notifications to students and 3rd parties, which can include reminders to return to the course and complete activities.
 
 The notification trigger is a specified period of time after a starting event, which may be enrolment in the course, completing an activity, or other course variables.
@@ -43,6 +39,10 @@ You could use this plugin to: <ul>
 The Reengagement activity is very flexible, explore what you can do with it.
 
 <a href=https://docs.moodle.org/39/en/Reengagement_activity>More Help</a>';
+$string['modulenameplural'] = 'Reengagements';
+$string['pluginadministration'] = '';
+$string['pluginname'] = 'Reengagement';
+$string['reengagement'] = 'reengagement';
 
 // Alphabetized.
 $string['activitycompleted'] = 'This activity has been marked as complete';
